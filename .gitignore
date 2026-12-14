@@ -1,0 +1,33 @@
+# Local development and private configuration
+/.local/
+.env
+.env.local
+/kubeconfig
+/go.work
+/go.work.sum
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+
+# Go binaries and test outputs
+/bin/
+/cubikin
+/cubikind
+/cubikin-agent
+/cubikin-controller
+/controller/controller
+*.test
+*.out
+
+# VM assets, mutable state and benchmark runs
+/assets/
+/data/
+/run/
+*.img
+*.sock
+*.sock.lock
+*.log
+/*.csv
+/.kvm-run-*/
+/kvm-results-*/
