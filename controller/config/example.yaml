@@ -1,0 +1,19 @@
+apiVersion: cubikin.io/v1alpha1
+kind: SandboxWarmPool
+metadata:
+  name: busybox
+spec:
+  template: busybox
+  cpu: 1
+  memoryMiB: 512
+  replicas: 1
+---
+apiVersion: cubikin.io/v1alpha1
+kind: Sandbox
+metadata:
+  name: demo
+spec:
+  template: busybox
+  cpu: 1
+  memoryMiB: 512
+  desiredState: Running
