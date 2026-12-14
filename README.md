@@ -154,6 +154,8 @@ python3 tests/e2e/restart.py
 
 真实虚拟机的验证流程见[性能基准](docs/benchmarks.md)。[Kubernetes Controller](controller/README.md) 使用独立的 Go 模块和测试环境。
 
-## 致谢
+## Acknowledgements
 
-Cubikin 的沙盒生命周期设计参考了 [CubeSandbox](https://github.com/TencentCloud/CubeSandbox)。
+Cubikin 的架构设计与部分实现思路参考了 [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)，包括沙盒生命周期管理、虚拟机运行时抽象、快照与恢复机制。
+
+Cubikin 聚焦于单机虚拟化沙盒的核心机制，并围绕启动性能、资源调度、预热池及 Kubernetes 集成开展实现与实验。
